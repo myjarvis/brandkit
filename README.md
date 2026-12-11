@@ -29,6 +29,8 @@ docker build -t jarvis-brandkit .
 docker run -d -p 8080:80 --name jarvis-brandkit jarvis-brandkit
 ```
 
+**Đang chạy:** https://brandkit-rose.vercel.app (Vercel tự deploy mỗi lần push lên `main`).
+
 **Host tĩnh** (Cloudflare Pages, Netlify, Vercel, GitHub Pages, S3…): trỏ thư mục publish vào `public/`, không có build command.
 
 Sau khi deploy lên **https**, ô "Link ảnh logo" trong mục Chữ ký email tự điền `https://<domain>/assets/logo-email.png`, nên chữ ký dán vào Gmail/Outlook hiển thị logo ngay.
