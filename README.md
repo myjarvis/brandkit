@@ -10,7 +10,7 @@ public/
 └── assets/
     ├── favicon.svg
     ├── logo-email.png         # Logo cho chữ ký email (link cố định)
-    ├── svg/*.svg              # 35 file gốc: logo, icon, họa tiết, danh thiếp, post, bìa slide
+    ├── svg/*.svg              # 35 file gốc: logo, icon, họa tiết, nền chia chương, danh thiếp, post, slide chia chương
     └── png/                   # favicon, apple-touch-icon, ảnh og:image
 ```
 

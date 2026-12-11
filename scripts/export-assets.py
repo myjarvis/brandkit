@@ -24,7 +24,7 @@ CHROME = os.environ.get("CHROME") or next(
 PNGS = [
     ("jarvis_favicon", 32, "assets/png/jarvis_favicon_32px.png"),
     ("jarvis_app_icon_gradient", 180, "assets/png/jarvis_app_icon_gradient_180px.png"),
-    ("jarvis_bia_slide_16x9", 1920, "assets/png/jarvis_bia_slide_16x9_1920px.png"),
+    ("jarvis_slide_chia_chuong_16x9", 1920, "assets/png/jarvis_slide_chia_chuong_16x9_1920px.png"),
     ("jarvis_logo_ngang_circle", 360, "assets/logo-email.png"),
 ]
 
